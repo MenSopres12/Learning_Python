@@ -1,16 +1,3 @@
-# * VARIABLES
-
-first_name = 'Albert'
-last_name = 'Bangsa'
-full_name = first_name + ' ' + last_name
-print('Name :', full_name)
-
-rad = 30
-phi = 22/7
-area = rad / 2
-cir = 2 * phi * rad
-print('Area : ', area)
-print('Circular : ', cir)
 
 # * EXERCISE
 name = 'albert'
@@ -48,3 +35,11 @@ print('Division : ', x / y)
 print('Modulus : ', x % y)
 print('Exponentiation : ', x ** y)
 print('Floor Division : ', x // y)
+
+# * EXERCISE 3
+print('\n===== TEMPERATURE CONVERTER =====')
+celc = 30.0
+
+print('Celcius : ', celc)
+print('Fahrenheit : ', (celc x 9/5) + 32)
+print('Kelvin : ', celc + 273.15)
