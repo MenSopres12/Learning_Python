@@ -16,6 +16,10 @@ print('\n===== SAVING CALCULATOR ======')
 balance = 500000
 
 print('Your balance : ', balance)
+
+print(' - Add 150.000')
+balance += 150000
+
 print(' - Spend 75.000')
 balance -= 75000
 
@@ -30,6 +34,7 @@ age = 20
 gpa = 3.5
 
 print('Is atleast 18 years old? ', age >= 18)
+print('Is younger than 18?', age < 18)
 print('Has GPA of atleast 3.0?', gpa >= 3.0)
 print('Satisfied both requirement?', gpa >= 3.0 and age >= 18)
 
@@ -41,8 +46,8 @@ password = 'py123'
 user = input("Username : ")
 pass1 = input("Password : ")
 
-print(user == username)
-print(pass1 == password)
+success = user == username and pass1 == password
+print('Login successful?', success)
 
 # * Exercise 5 (Final)
 print('\n====== String Detective ======')
@@ -51,3 +56,5 @@ programming_language = "Python"
 print('Py' in programming_language)
 print('Java' in programming_language)
 print('python' in programming_language)
+print('Java' not in programming_language)
+print('python' == programming_language)
