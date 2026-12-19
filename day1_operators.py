@@ -23,3 +23,12 @@ print(' - Double remaining balance')
 balance *= 2
 
 print('Final Balance : ', balance)
+
+# * Exercise 3
+print('====== Student Eligibility ======')
+age = 20
+gpa = 3.5
+
+print('Is atleast 18 years old? ', x = age >= 18)
+print('Has GPA of atleast 3.0?', y gpa >= 3.0)
+ 
