@@ -41,5 +41,24 @@ print('\n===== TEMPERATURE CONVERTER =====')
 celc = 30.0
 
 print('Celcius : ', celc)
-print('Fahrenheit : ', (celc x 9/5) + 32)
+print('Fahrenheit : ', (celc * 9/5) + 32)
 print('Kelvin : ', celc + 273.15)
+
+# * EXERCISE 4
+print('\n ===== SHOP RECEIPT ======')
+prod = 'Keyboard'
+price = 150000
+quant = 2
+disc = '10%'
+disccalc = 10/100
+subtotal = price * quant
+discamnt = subtotal * disccalc
+finalpr = subtotal - discamnt
+
+print('Product : ', prod)
+print('Price : ', price)
+print('Quantity : ', quant)
+print('Subtotal : ', subtotal)
+print('Discount :', disc)
+print('Discount Amount : ', discamnt)
+print('Final Price : ', finalpr)
