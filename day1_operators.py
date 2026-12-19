@@ -43,3 +43,11 @@ pass1 = input("Password : ")
 
 print(user == username)
 print(pass1 == password)
+
+# * Exercise 5 (Final)
+print('\n====== String Detective ======')
+programming_language = "Python"
+
+print('Py' in programming_language)
+print('Java' in programming_language)
+print('python' in programming_language)
