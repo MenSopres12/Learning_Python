@@ -12,7 +12,7 @@ print(a**b)
 print(a//b)
 
 # * EXERCISE 2
-print('===== SAVING CALCULATOR ======')
+print('\n===== SAVING CALCULATOR ======')
 balance = 500000
 
 print('Your balance : ', balance)
@@ -25,10 +25,21 @@ balance *= 2
 print('Final Balance : ', balance)
 
 # * Exercise 3
-print('====== Student Eligibility ======')
+print('\n====== Student Eligibility ======')
 age = 20
 gpa = 3.5
 
-print('Is atleast 18 years old? ', x = age >= 18)
-print('Has GPA of atleast 3.0?', y gpa >= 3.0)
- 
+print('Is atleast 18 years old? ', age >= 18)
+print('Has GPA of atleast 3.0?', gpa >= 3.0)
+print('Satisfied both requirement?', gpa >= 3.0 and age >= 18)
+
+# * Exercise 4
+print('\n====== Login System ======')
+username = 'albert'
+password = 'py123'
+
+user = input("Username : ")
+pass1 = input("Password : ")
+
+print(user == username)
+print(pass1 == password)
