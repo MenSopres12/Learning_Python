@@ -10,3 +10,11 @@ print('Lowercase : ', full_name.lower())
 print('Title Case : ', full_name.title())
 print('Total Character : ', full_name.__len__())
 
+# * EXERCISE 2 
+print('\n===== STRING SLICING =====')
+word = input("Enter a word : ")
+
+print("First character : ", word[0])
+print("Last character : ", word[-1])
+print("Reversed :", word[::-1])
+print("Length : ", len(word))
