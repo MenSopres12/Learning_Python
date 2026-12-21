@@ -42,4 +42,16 @@ elif (z < 0):
 else: 
     print("E")
 
+# * EXERCISE 4
+print("\n===== LOGIN AUTH =====")
+v = input("Enter username : ")
+b = input("Enter password : ")
 
+user = "123"
+pass = "234"
+
+if (v == user):
+    if (b == pass):
+        print("Login succesfull!")
+    else: 
+        print("Password is wrong")
