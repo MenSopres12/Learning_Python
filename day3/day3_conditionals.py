@@ -47,11 +47,38 @@ print("\n===== LOGIN AUTH =====")
 v = input("Enter username : ")
 b = input("Enter password : ")
 
-user = "123"
-pass = "234"
+username = "123"
+password = "234"
 
-if (v == user):
-    if (b == pass):
-        print("Login succesfull!")
-    else: 
-        print("Password is wrong")
+if (v == username and b == password):
+    print("Login succesful!")
+else:
+    print("Login failed!")
+
+# * EXERCISE 5 (Final)
+one = int(input("Enter 1st number : "))
+two = int(input("Enter 2nd number : "))
+three = int(input("Enter 3rd number : "))
+
+if one > two and one > three:
+    print("Largest : ", one)
+elif two > one and two > three:
+    print("Largest : ", two)
+else:
+    print("Largest : ", three)
+
+if one < two and one < three:
+    print("Smallest : ", one)
+elif two < one and two < three:
+    print("Smallest : ", two)
+else:
+    print("Smallest : ", three)
+
+
+if one == two == three:
+    equal = True;
+else:
+    equal = False
+
+
+print("All numbers are equal :", equal)
