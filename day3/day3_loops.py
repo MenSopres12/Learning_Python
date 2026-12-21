@@ -1,6 +1,6 @@
 # * EXERCISE 1
 
-number = 0
+number = 1
 
 while number <= 100:
     print(number)

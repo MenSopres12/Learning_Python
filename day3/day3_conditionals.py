@@ -12,7 +12,7 @@ else :
 print('\n===== AGE CLASSIFIER =====')
 y = int(input("Enter your age : "))
 
-if (0 < y <= 12):
+if (0 <= y <= 12):
     print("Child.")
 elif (12 < y <= 17):
     print("Teenager.")
@@ -35,7 +35,7 @@ elif(69 < z <= 79):
     print("C")
 elif(59 < z <= 69):
     print("D")
-elif(z < 60):
+elif(0 <= z < 60):
     print("E")
 else: 
     print("Invalid")
