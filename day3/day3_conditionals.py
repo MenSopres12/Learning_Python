@@ -3,9 +3,9 @@ print("===== EVEN or ODD DETECTOR =====")
 x = int(input("Enter a number : "))
 
 if (x % 2 == 0):
-    print(x, "is an odd number.")
-else :
     print(x, "is an even number.")
+else :
+    print(x, "is an odd number.")
 
 
 # * EXERCISE 2
@@ -35,12 +35,10 @@ elif(69 < z <= 79):
     print("C")
 elif(59 < z <= 69):
     print("D")
-elif(z > 100):
-    print("Invalid, no more than 100")
-elif (z < 0):
-    print("Invalid, no less than 0")
-else: 
+elif(z < 60):
     print("E")
+else: 
+    print("Invalid")
 
 # * EXERCISE 4
 print("\n===== LOGIN AUTH =====")
@@ -60,16 +58,16 @@ one = int(input("Enter 1st number : "))
 two = int(input("Enter 2nd number : "))
 three = int(input("Enter 3rd number : "))
 
-if one > two and one > three:
+if one >= two and one >= three:
     print("Largest : ", one)
-elif two > one and two > three:
+elif two >= one and two >= three:
     print("Largest : ", two)
 else:
     print("Largest : ", three)
 
-if one < two and one < three:
+if one <= two and one <= three:
     print("Smallest : ", one)
-elif two < one and two < three:
+elif two <= one and two <= three:
     print("Smallest : ", two)
 else:
     print("Smallest : ", three)
