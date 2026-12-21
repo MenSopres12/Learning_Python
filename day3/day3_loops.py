@@ -1,3 +1,5 @@
+## WHILE
+
 # * EXERCISE 1
 
 number = 1
@@ -39,3 +41,13 @@ while password != "123":
     password = input("Enter your password : ")
 
 print("Login succesfull!")
+
+
+
+## FOR
+
+# * EXERCISE 1
+
+for i in range(101):
+    print(i)
+    
