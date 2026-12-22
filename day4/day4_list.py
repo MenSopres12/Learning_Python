@@ -16,7 +16,36 @@ for i in info:
 # * EXERCISE 3
 
 numbers = [10, 20, 30, 40, 50, 60, 70]
+
 print('First number : ', numbers[0])
 print('Fourth number : ', numbers[3])
 print('Last number : ', numbers[-1])
 print('2nd to last number : ', numbers[-2])
+
+# * EXERCISE 4
+
+shopping_list = ["Rice", "Eggs", "Milk", "Bread"]
+
+shopping_list[2] = "Coffee"
+print(shopping_list)
+shopping_list.append("Sugar")
+shopping_list.insert(1, "Butter")
+print(shopping_list)
+
+# * EXERCISE 5
+
+games = ["Minecraft", "Valorant", "GTA V", "Dota 2", "Roblox"]
+
+games.remove("Roblox")
+deleted_games = games.pop(1)
+print(deleted_games)
+
+# * EXERCISE 6
+
+task = []
+
+task.append('Check')
+task.append('Beebop')
+task.append('Melor')
+task.remove('Beebop')
+print(task)
