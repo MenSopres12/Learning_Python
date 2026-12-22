@@ -56,4 +56,7 @@ task.append('Beebop')
 task.append('Melor')
 task.insert(0, 'Urgent task')
 task.remove('Beebop')
+
+removedtask = task.pop(2)
 print(task)
+print(removedtask)
