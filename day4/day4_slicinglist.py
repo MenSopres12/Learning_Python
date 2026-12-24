@@ -28,7 +28,7 @@ print("Reverse all elements : ", numbers[::-1])
 
 print("Reverse 3 last elements : ", numbers[:3:-1])
 
-print("Reverse 5-1 elements : ", numbers[6:1:-1])
+print("Reverse 5-1 elements : ", numbers[5:1:-1])
 
 print("Reverse every 2 elements : ", numbers[::-2])
 
