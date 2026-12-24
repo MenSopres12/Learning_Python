@@ -39,6 +39,7 @@ print(highest[0])
 lowest = sorted(scores3)
 print(lowest[0])
 
-scores3.sort()
-print(scores3)
+sorted_last = sorted(scores3)
+print(sorted_last)
+print(sorted)
 
