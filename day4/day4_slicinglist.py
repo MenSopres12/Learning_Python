@@ -10,7 +10,7 @@ print("1=5 elements : ", numbers[2:6:1])
 
 print("5 elements : ", numbers[:5:1])
 
-print("3 elements : ", numbers[3::1])
+print("3 elements : ", numbers[2::1])
 
 # * EXERCISE 2
 
@@ -50,10 +50,10 @@ print("Every 2nd languages : ", languages[::2])
 lang = []
 
 for i in range(5):
-    lang1 = input("\nEnter a programming language ({i}) : ")
+    lang1 = input("Enter your programming languages : ")
     lang.append(lang1)
 
-print("First 3 languages : ", lang[0:2:1])
+print("First 3 languages : ", lang[0:3:1])
 print("Last 2 languages : ", lang[-2::1])
 print("Reverse languages : ", lang[::-1])
 
