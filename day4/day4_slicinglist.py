@@ -75,8 +75,8 @@ print("New scores : ", scoresnew)
 
 random = [1, 2, 3, 4 ,5 ,6, 7, 8, 9, 10]
 
-print("First 4 elements : ", random[:5:1])
-print("Middle element : ", random[4:5:1])
+print("First 4 elements : ", random[:4:1])
+print("Middle element : ", random[4:6:1])
 print("Last 4 element : ", random[6::1])
 print("Reversed elements : ", random[::-1])
 print("Every 3rd elements : ", random[::3])
