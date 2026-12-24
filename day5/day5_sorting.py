@@ -15,9 +15,9 @@ scoressorted = sorted(scores)
 print(scores)
 print(scoressorted)
 
-scores.sort(reverse=True)
+new_score = sorted(scores, reverse=True)
 
-print(scores)
+print(new_score)
 
 # * EXERCISE 3
 
@@ -26,7 +26,7 @@ languages = ["Python", "Java", "C++", "Go", "Rust", "JavaScript"]
 languages.sort()
 print(languages)
 
-lang2 = sorted(languages)
+lang2 = sorted(languages, reverse=True)
 print(lang2)
 
 # * EXERCISE 4
